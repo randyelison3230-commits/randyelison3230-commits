@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 👋 Olá, eu sou Randy!
+# 👋 Olá, eu sou Randyelison!
 
 ### 🛡️ Information Security Student | Cybersecurity Enthusiast
 
@@ -130,6 +130,8 @@ Ferramenta de reconhecimento desenvolvida em Python como projeto de estudo na á
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Randy-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/randyelison-ferreira-gomes-de-sousa-3627543a7/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-randyelison3230--commits-181717?style=for-the-badge&logo=github)](https://github.com/randyelison3230-commits)
+
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:randyelison3230@gmail.com)
 
 </div>
 
